@@ -63,6 +63,11 @@ on:
       - "!README.md"
   workflow_dispatch:
 
+# Prevent an older build from overwriting a newer gh-pages deployment.
+concurrency:
+  group: deploy-site-${{ github.ref }}
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
