@@ -8,7 +8,7 @@ category: project
 related_publications: false
 ---
 
-This project, led by **[Seungbin You](https://scholar.google.co.kr/citations?user=14WuFEkAAAAJ&hl=ko)**, focuses on the design and development of a Plate Harmonic Reducer.
+This project, led by **[Seungbin You](https://seungbinyou.com)**, focuses on the design and development of a Plate Harmonic Reducer.
 
 Conventional harmonic drives, while precise, suffer from bulky axial lengths and efficiency drops at lower reduction ratios. This research series introduces a breakthrough **Axial Deformation mechanism**, transforming the traditional cup-shaped gear into a flat, plate-like form. By leveraging Kirchhoff-Love plate theory and innovative contact geometries, these studies provide a complete roadmap from theoretical invention to industrial optimization.
 

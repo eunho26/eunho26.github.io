@@ -14,7 +14,7 @@ related_publications: false
 </style>
 
 <div class="project-publication-meta" style="text-align: center" markdown="1">
-<span class="project-publication-authors"><strong><a href="https://scholar.google.com/citations?user=vRn95rwAAAAJ">Eunho Sung</a></strong><sup>1</sup>, <a href="https://scholar.google.co.kr/citations?user=14WuFEkAAAAJ&amp;hl=ko&amp;oi=ao">Seungbin You</a><sup>1</sup>, <a href="https://roro07ksy.github.io/seungyeon_kim/">Seungyeon Kim</a><sup>2</sup>, and <a href="https://scholar.google.co.kr/citations?user=XtKmE78AAAAJ&amp;hl=ko">Jaeheung Park</a><sup>1</sup></span><br>
+<span class="project-publication-authors"><strong><a href="https://scholar.google.com/citations?user=vRn95rwAAAAJ">Eunho Sung</a></strong><sup>1</sup>, <a href="https://seungbinyou.com">Seungbin You</a><sup>1</sup>, <a href="https://roro07ksy.github.io/seungyeon_kim/">Seungyeon Kim</a><sup>2</sup>, and <a href="https://scholar.google.co.kr/citations?user=XtKmE78AAAAJ&amp;hl=ko">Jaeheung Park</a><sup>1</sup></span><br>
 <sup>1</sup> Seoul National University<br>
 <sup>2</sup> Samsung Advanced Institute of Technology, Samsung Electronics<br>
 </div>
