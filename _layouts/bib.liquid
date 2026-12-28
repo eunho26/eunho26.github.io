@@ -162,7 +162,8 @@
     {% else %}
       {% capture entrytype %}{% endcapture %}
     {% endif %}
-    {% if entry.month %}
+    {% assign entrymonth = '' %}
+    {% if entry.month != blank %}
       {% capture entrymonth %}{{ " " }}{{ entry.month | capitalize }}{% endcapture %}
     {% endif %}
     {% if entry.year %}
@@ -208,7 +209,9 @@
       {% endif %}
       {% if entry.html %}
         {% if entry.html contains '://' %}
-          <a href="{{ entry.html }}" class="btn btn-sm z-depth-0" role="button">{% if entry.html contains 'ieeexplore.ieee.org/' %}IEEE Xplore{% else %}HTML{% endif %}</a>
+          <a href="{{ entry.html }}" class="btn btn-sm z-depth-0" role="button">
+            {%- if entry.html contains 'ieeexplore.ieee.org/' %}IEEE Xplore{% else %}HTML{% endif -%}
+          </a>
         {% else %}
           <a href="{{ entry.html | prepend: '/assets/html/' | relative_url }}" class="btn btn-sm z-depth-0" role="button">HTML</a>
         {% endif %}
@@ -360,7 +363,7 @@
       <div class="bibtex hidden">
         {% highlight bibtex %}
         {{- entry.bibtex | hideCustomBibtex -}}
-        {% endhighlight %}
+      {% endhighlight %}
       </div>
     {% endif %}
 
