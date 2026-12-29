@@ -398,15 +398,7 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/the_godfather/";
-            },},{id: "news-a-long-announcement-with-details",
-          title: 'A long announcement with details',
-          description: "",
-          section: "News",handler: () => {
-              window.location.href = "/news/announcement_2/";
-            },},{id: "news-a-simple-inline-announcement-with-markdown-emoji-sparkles-smile",
-          title: 'A simple inline announcement with Markdown emoji! :sparkles: :smile:',
-          description: "",
-          section: "News",},{id: "news-competed-as-a-semi-finalist-in-the-ana-avatar-xprize-as-part-of-team-snu-miami-usa",
+            },},{id: "news-competed-as-a-semi-finalist-in-the-ana-avatar-xprize-as-part-of-team-snu-miami-usa",
           title: 'Competed as a semi-finalist in the ANA Avatar XPRIZE as part of Team...',
           description: "",
           section: "News",},{id: "news-attended-the-international-conference-on-intelligent-robots-and-systems-iros-kyoto-japan",
