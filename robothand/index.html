@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SNU-Avatar Robot Hand</title>
+  <style>
+    * { box-sizing: border-box }
+    body { margin: auto; width: min(89%, 1180px); color: #17212b; font: 17px/1.55 Arial, sans-serif }
+    header, footer, .hero, dl { display: flex; align-items: center; justify-content: space-between }
+    header, footer, dt, .label { font: bold 12px/1.5 monospace; text-transform: uppercase; letter-spacing: .08em }
+    header, footer { padding: 24px 0; gap: 16px }
+    header, dl { border-bottom: 1px solid #ccd4da }
+    .label, header span { color: #1756c9 }
+    .hero { padding: 5vw 0; gap: 4% }
+    .hero div { width: 50% }
+    img { display: block; width: 100% }
+    .hero img { width: 46% }
+    h1 { font-size: clamp(42px, 7vw, 94px); line-height: .98; letter-spacing: -.065em; margin: 22px 0 }
+    p { color: #475664; max-width: 48ch }
+    a { display: inline-block; background: #1756c9; color: white; text-decoration: none; padding: 12px 21px; border-radius: 6px; margin-top: 12px }
+    a:hover { background: #103d90 }
+    dl { margin: 0; padding: 28px 0; border-top: 1px solid #ccd4da }
+    dt { color: #586671 }
+    dd { margin: 0; font-size: 36px; letter-spacing: -.04em }
+    article { display: grid; grid-template-columns: 1fr 1.45fr; align-items: center; gap: 5%; padding: 60px 0 }
+    h2 { font-size: 34px; line-height: 1.1; letter-spacing: -.04em; margin: 14px 0 }
+    footer { border-top: 1px solid #ccd4da }
+    @media (max-width: 760px) {
+      .hero, article, dl { display: grid; grid-template-columns: 1fr; gap: 28px; padding: 32px 0 }
+      .hero div, .hero img { width: 100% }
+      dl { grid-template-columns: 1fr 1fr }
+      header, footer, dt { font-size: 10px }
+    }
+  </style>
+</head>
+<body>
+  <header><span>■ SNU-Avatar</span> IEEE Humanoids 2023</header>
+  <main>
+    <section class="hero">
+      <div>
+        <span class="label">Teleoperation research</span>
+        <h1>SNU-Avatar<br>Robot Hand</h1>
+        <p>A four-fingered robotic hand that lets a remote operator gesture, grasp everyday objects and use tools.</p>
+        <a href="https://doi.org/10.1109/Humanoids57100.2023.10375222">Read the paper ↗</a>
+      </div>
+      <img src="../assets/img/Hand_01_02.png" alt="Robot hand with arrows showing finger flexion and lateral motion">
+    </section>
+    <dl>
+      <div><dt>Fingers</dt><dd>4</dd></div>
+      <div><dt>Degrees of freedom</dt><dd>8</dd></div>
+      <div><dt>Lever pull</dt><dd>40 N</dd></div>
+      <div><dt>Payload</dt><dd>2 kg</dd></div>
+    </dl>
+    <article>
+      <div>
+        <span class="label">01 / Mechanism</span>
+        <h2>How the fingers bend</h2>
+        <p>A single linear actuator bends and straightens each finger through a series of four-bar linkages. Springs let the joints yield as the fingers close around an object.</p>
+      </div>
+      <img src="../assets/img/Hand_01_03.png" alt="Modular components of the finger mechanism">
+    </article>
+    <article>
+      <div>
+        <span class="label">02 / Field tests</span>
+        <h2>ANA Avatar XPRIZE</h2>
+        <p>During the competition finals, the remote operator used the hand to pull a lever, lift and operate a drill, and open a rock cabinet.</p>
+      </div>
+      <img src="../assets/img/Hand_01_01.png" alt="The teleoperated robot performing competition tasks">
+    </article>
+  </main>
+  <footer>Eunho Sung · Seungbin You · Seungyeon Kim · Jaeheung Park</footer>
+</body>
+</html>
